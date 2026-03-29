@@ -1,4 +1,6 @@
 const OPTIONS = ['rock', 'paper', 'scissors'];
+let humanScore = 0;
+let computerScore = 0;
 
 // Randomly return a choice
 function getComputerChoice() {
@@ -16,7 +18,7 @@ function getHumanChoice() {
   while (!OPTIONS.includes(userChoice)) {
     //  PROMPT the player to make a choice.
     userChoice = prompt("rock, paper, or scissors? You must select one and it must be one of the options provided.");
-    //  FORMAT user choice to lower case
+    // FORMAT user choice to lower case
     userChoice = userChoice.toLowerCase();
 
     // ENDWHILE
@@ -24,6 +26,3 @@ function getHumanChoice() {
   // RETURN the user's choice
   return userChoice;
 }
-
-console.log(`${getComputerChoice()}`);
-console.log(`${getHumanChoice()}`);
