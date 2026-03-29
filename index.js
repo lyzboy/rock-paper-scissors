@@ -1,6 +1,10 @@
 // Randomly return a choice
 function getComputerChoice() {
   // SET a list of choices using "rock", "paper", "scissors"
-  // SET a random number from available choices
+  const OPTIONS = ['rock', 'paper', 'scissors'];
+  // GET a random index from available choices
+  const selectedOption = OPTIONS[Math.floor(Math.random() * OPTIONS.length)]
   // RETURN the randomly selected choice
+  return selectedOption;
 }
+
