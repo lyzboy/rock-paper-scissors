@@ -1,6 +1,4 @@
 const OPTIONS = ['rock', 'paper', 'scissors'];
-let humanScore = 0;
-let computerScore = 0;
 
 // Randomly return a choice
 function getComputerChoice() {
@@ -27,95 +25,107 @@ function getHumanChoice() {
   return userChoice;
 }
 
-function playRound(humanChoice, computerChoice) {
-  //IF human choice is rock
-  if (humanChoice === "rock") {
-    // IF computer choice is paper THEN
-    if (computerChoice === "paper") {
-      // PRINT computer wins
-      console.log(`Computer wins :( Player picked ${humanChoice} and Computer picked ${computerChoice}.`);
-      // INCREMENT computer score
-      computerScore++;
-      // PRINT scores
-      console.log(`Player: ${humanScore} - Computer: ${computerScore}`);
-    }
-    // ELSEIF computer choice is scissors THEN
-    else if (computerChoice === "scissors") {
-      // PRINT player wins
-      console.log(`Player wins :) Player picked ${humanChoice} and Computer picked ${computerChoice}.`);
-      // INCREMENT player score
-      humanScore++;
-      // PRINT scores
-      console.log(`Player: ${humanScore} - Computer: ${computerScore}`);
-    }
-    // ELSE
-    else {
-      // PRINT it's a tie
-      console.log(`It's a tie! Player picked ${humanChoice} and Computer picked ${computerChoice}.`);
-      // PRINT scores
-      console.log(`Player: ${humanScore} - Computer: ${computerScore}`);
-    }
-    // ENDIF
-  }
-  //ELSEIF human choice is paper
-  else if (humanChoice === 'paper') {
-    // IF computer choice is rock THEN
-    if (computerChoice === 'rock') {
-      // PRINT player wins
-      console.log(`Player wins :) Player picked ${humanChoice} and Computer picked ${computerChoice}.`);
-      // INCREMENT player score
-      humanScore++;
-      // PRINT scores
-      console.log(`Player: ${humanScore} - Computer: ${computerScore}`);
-    }
-    // ELSEIF computer choice is scissors
-    else if (computerChoice === "scissors") {
-      // PRINT computer wins
-      console.log(`Computer wins :( Player picked ${humanChoice} and Computer picked ${computerChoice}.`);
-      // INCREMENT computer score
-      computerScore++;
-      // PRINT scores
-      console.log(`Player: ${humanScore} - Computer: ${computerScore}`);
-    }
-    // ELSE
-    else {
-      // PRINT it's a tie
-      console.log(`It's a tie! Player picked ${humanChoice} and Computer picked ${computerChoice}.`);
-      // PRINT scores
-      console.log(`Player: ${humanScore} - Computer: ${computerScore}`);
-    }
-  }
-  //ELSE
-  else {
-    // IF computer choice is paper THEN
-    if (computerChoice === 'paper') {
-      // PRINT player wins
-      console.log(`Player wins :) Player picked ${humanChoice} and Computer picked ${computerChoice}.`);
-      // INCREMENT player score
-      humanScore++;
-      // PRINT scores
-      console.log(`Player: ${humanScore} - Computer: ${computerScore}`);
-    }
-    // ELSEIF computer choice is rock THEN
-    else if (computerChoice === 'rock') {
-      // PRINT computer wins
-      console.log(`Computer wins :( Player picked ${humanChoice} and Computer picked ${computerChoice}.`);
-      // INCREMENT computer score
-      computerScore++;
-      // PRINT scores
-      console.log(`Player: ${humanScore} - Computer: ${computerScore}`);
-    }
-    // ELSE
-    else {
-      // PRINT it's a tie
-      console.log(`It's a tie! Player picked ${humanChoice} and Computer picked ${computerChoice}.`);
-      // PRINT scores
-      console.log(`Player: ${humanScore} - Computer: ${computerScore}`);
+
+
+function playGame() {
+
+  let humanScore = 0;
+  let computerScore = 0;
+
+  function playRound(humanChoice, computerChoice) {
+    //IF human choice is rock
+    if (humanChoice === "rock") {
+      // IF computer choice is paper THEN
+      if (computerChoice === "paper") {
+        // PRINT computer wins
+        console.log(`Computer wins :( Player picked ${humanChoice} and Computer picked ${computerChoice}.`);
+        // INCREMENT computer score
+        computerScore++;
+        // PRINT scores
+        console.log(`Player: ${humanScore} - Computer: ${computerScore}`);
+      }
+      // ELSEIF computer choice is scissors THEN
+      else if (computerChoice === "scissors") {
+        // PRINT player wins
+        console.log(`Player wins :) Player picked ${humanChoice} and Computer picked ${computerChoice}.`);
+        // INCREMENT player score
+        humanScore++;
+        // PRINT scores
+        console.log(`Player: ${humanScore} - Computer: ${computerScore}`);
+      }
+      // ELSE
+      else {
+        // PRINT it's a tie
+        console.log(`It's a tie! Player picked ${humanChoice} and Computer picked ${computerChoice}.`);
+        // PRINT scores
+        console.log(`Player: ${humanScore} - Computer: ${computerScore}`);
+      }
       // ENDIF
     }
-    //ENDIF
+    //ELSEIF human choice is paper
+    else if (humanChoice === 'paper') {
+      // IF computer choice is rock THEN
+      if (computerChoice === 'rock') {
+        // PRINT player wins
+        console.log(`Player wins :) Player picked ${humanChoice} and Computer picked ${computerChoice}.`);
+        // INCREMENT player score
+        humanScore++;
+        // PRINT scores
+        console.log(`Player: ${humanScore} - Computer: ${computerScore}`);
+      }
+      // ELSEIF computer choice is scissors
+      else if (computerChoice === "scissors") {
+        // PRINT computer wins
+        console.log(`Computer wins :( Player picked ${humanChoice} and Computer picked ${computerChoice}.`);
+        // INCREMENT computer score
+        computerScore++;
+        // PRINT scores
+        console.log(`Player: ${humanScore} - Computer: ${computerScore}`);
+      }
+      // ELSE
+      else {
+        // PRINT it's a tie
+        console.log(`It's a tie! Player picked ${humanChoice} and Computer picked ${computerChoice}.`);
+        // PRINT scores
+        console.log(`Player: ${humanScore} - Computer: ${computerScore}`);
+      }
+    }
+    //ELSE
+    else {
+      // IF computer choice is paper THEN
+      if (computerChoice === 'paper') {
+        // PRINT player wins
+        console.log(`Player wins :) Player picked ${humanChoice} and Computer picked ${computerChoice}.`);
+        // INCREMENT player score
+        humanScore++;
+        // PRINT scores
+        console.log(`Player: ${humanScore} - Computer: ${computerScore}`);
+      }
+      // ELSEIF computer choice is rock THEN
+      else if (computerChoice === 'rock') {
+        // PRINT computer wins
+        console.log(`Computer wins :( Player picked ${humanChoice} and Computer picked ${computerChoice}.`);
+        // INCREMENT computer score
+        computerScore++;
+        // PRINT scores
+        console.log(`Player: ${humanScore} - Computer: ${computerScore}`);
+      }
+      // ELSE
+      else {
+        // PRINT it's a tie
+        console.log(`It's a tie! Player picked ${humanChoice} and Computer picked ${computerChoice}.`);
+        // PRINT scores
+        console.log(`Player: ${humanScore} - Computer: ${computerScore}`);
+        // ENDIF
+      }
+      //ENDIF
+    }
+  }
+  for (let i = 0; i < 5; i++) {
+    const humanChoice = getHumanChoice();
+    const computerChoice = getComputerChoice();
+    playRound(humanChoice, computerChoice);
   }
 }
-const humanChoice = getHumanChoice();
-const computerChoice = getComputerChoice();
-playRound(humanChoice, computerChoice);
+
+playGame();
